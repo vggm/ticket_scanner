@@ -16,4 +16,4 @@ tests/eval/
 .env.*
 !.env.example
 .superpowers/
-docs/
+docs/superpowers/
