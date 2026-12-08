@@ -41,7 +41,7 @@ curl -H "X-API-Key: $API_KEY" -F image=@arriba.jpg -F image=@abajo.jpg 127.0.0.1
 | `items[].quantity` | Units, or kg for products sold by weight; `null` if it does not appear. |
 | `items[].unit_price_cents` | Price per unit or per kg; `null` if it does not appear. |
 | `items[].amount_cents` | Amount of the line. Discounts come as negative lines. |
-| `model` | Model that finally did the extraction. |
+| `model` | Model that did the extraction in the end. |
 
 Amounts are in whole cents to avoid rounding errors: €26.80 is `2680`.
 

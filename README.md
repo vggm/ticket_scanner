@@ -8,7 +8,7 @@ An HTTP service that turns the photo of a Spanish shopping receipt into structur
 
 - **Reads receipts from photos.** JPEG, PNG, WEBP and HEIC/HEIF (iPhone photos); a long receipt can be split into up to 5 overlapping photos.
 - **Returns data ready to store.** A fixed JSON shape with amounts in whole cents, so there are no rounding errors.
-- **Checks its own work.** The receipt's arithmetic and date are validated, and anything doubtful comes back as `revisar` with a list of warnings instead of being invented.
+- **Checks its own work.** The receipt's arithmetic and date are validated; a doubtful reading comes back as `revisar` with a list of warnings, and unreadable amounts are left empty instead of being invented.
 - **Fixes doubtful readings.** When a reading has warnings, a stronger model tries again and the better result is kept.
 - **Can run without Google.** An optional local model through Ollama takes over when Google does not answer, or can be the main model.
 

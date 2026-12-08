@@ -20,6 +20,8 @@ uv run pytest                                              # offline tests (simu
 LIVE_TICKET_IMAGE=ticket.jpg uv run pytest -m live -s      # real test against Gemini (needs AISTUDIO_KEY)
 ```
 
+## Code layout
+
 ```
 ticket_scanner/
   api.py          endpoints, authentication, HTTP errors and logging
